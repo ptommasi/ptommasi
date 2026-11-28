@@ -2,11 +2,7 @@
 
 Software engineer working on privacy and AI at scale, with a past in healthcare AI and knowledge graphs. Most of my code lives in work repos and my homelab Forgejo. I publish the odd tool that solved a niche problem of mine, in case it's yours too.
 
-You can find more about me on:
-
-- [LinkedIn](https://www.linkedin.com/in/ptommasi)
-- [Google Scholar](https://scholar.google.com/citations?user=Pz8Zm_8AAAAJ) (25 papers)
-- [Google Patents](https://patents.google.com/?inventor=Pierpaolo+Tommasi) (22 granted)
+[LinkedIn](https://www.linkedin.com/in/ptommasi) · [Google Scholar](https://scholar.google.com/citations?user=Pz8Zm_8AAAAJ) (25 papers) · [Google Patents](https://patents.google.com/?inventor=Pierpaolo+Tommasi) (22 granted)
 
 ### Side projects
 
